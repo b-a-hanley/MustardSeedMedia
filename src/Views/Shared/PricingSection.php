@@ -16,7 +16,7 @@
         <p class="text-gray-700 mb-6">Affordable signposting to your church.</p>
 
         <div class="flex items-baseline justify-center mb-6">
-          <span class="text-5xl font-extrabold">£11.30</span>
+          <span class="text-5xl font-extrabold">£12.30</span>
           <span class="text-colour ml-2 text-gray-500">/month</span>
         </div>
 
@@ -59,7 +59,7 @@
         <p class="text-gray-700 mb-6">Best deal for a comprehensive website.</p>
 
         <div class="flex items-baseline justify-center mb-6">
-          <span class="text-5xl font-extrabold">£13.90</span>
+          <span class="text-5xl font-extrabold">£15.90</span>
           <span class="text-colour ml-2 text-gray-500">/month</span>
         </div>
 

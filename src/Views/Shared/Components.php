@@ -63,7 +63,7 @@ whole
 
 whole
 <?
-  page(
+  page
     title("Our Story");
     row(
       img("/assets/Fishing-net.jpg", 

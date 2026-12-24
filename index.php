@@ -32,20 +32,12 @@ switch ($uri) {
 		$controller = new Controllers\OurTeamController();
 		$controller->index();
 		break;
-	case '/ben-hanley':
-		$controller = new Controllers\OurTeamController();
-		$controller->index();
-		break;
 	case '/maintenance':
 		$controller = new Controllers\MaintenanceController();
 		$controller->index();
 		break;
 	case '/premium':
 		$controller = new Controllers\PremiumController();
-		$controller->index();
-		break;
-	case '/starter':
-		$controller = new Controllers\StarterController();
 		$controller->index();
 		break;
 	case '/instructions':
@@ -112,6 +104,18 @@ switch ($uri) {
 	case '/contact-us':
 		$controller = new Controllers\ContactUsController();
 		$controller->index();
+		break;
+	case '/starter':
+		$controller = new Controllers\StarterController();
+		$controller->home();
+		break;
+	case '/starter/about':
+		$controller = new Controllers\StarterController();
+		$controller->about();
+		break;
+	case '/starter/our-team':
+		$controller = new Controllers\StarterController();
+		$controller->team();
 		break;
 	case '/birthday/af2sg/abbie':
 		$controller = new Controllers\Birthday\AbbieController();

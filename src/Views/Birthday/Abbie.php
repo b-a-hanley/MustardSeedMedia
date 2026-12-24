@@ -6,7 +6,7 @@
   <link rel="icon" type="image/x-icon" href="/assets/Logo-brown-flav.ico">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.2/dist/flowbite.min.js"></script>
-  <link rel="stylesheet" href="/assets/css/Colours.css">
+  <link rel="stylesheet" href="/assets/css/Mustard.css">
 </head>
 <body class="bg-[#6b705c]">
 <div class="justify-center bg-section-background mx-6 my-6 rounded-xl sm:py-16">

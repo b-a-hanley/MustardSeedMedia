@@ -1,5 +1,5 @@
 <?php
-require_once 'src/Views/Shared/CustomHeader.php';
+require_once 'src/Views/Shared/ChristianUnionFooter.php';
 ?>
 
 <section class="bg-section-background flex justify-center items-center mx-4 my-6 rounded-xl sm:py-12 min-h-screen">
