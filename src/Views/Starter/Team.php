@@ -15,9 +15,9 @@ require_once 'src/Views/Starter/Header.php';
             src="../../../public/assets/PortsMethodist/Ray.png"></div>
       </div>
       <div class="p-5">
-        <h3 class="text-2xl font-bold tracking-tight text-colour">Ray</h3><span
+        <h3 class="text-2xl font-bold tracking-tight text-colour">Lee</h3><span
           class="text-xl text-colour">Minister</span>
-        <p class="mt-3 mb-4 font-light text-colour">Ray is the Minister at Portsmouth Methodist and leads our church
+        <p class="mt-3 mb-4 font-light text-colour">Lee is the Minister at Saint Mary's and leads our church
           family.</p>
         <div class="flex flex-col sm:flex-row gap-2 w-full"><a href="mailto:mission@church.com" class="
             bg-white text-black hover:bg-zinc-100
@@ -33,10 +33,8 @@ require_once 'src/Views/Starter/Header.php';
             src="../../../public/assets/PortsMethodist/Susan.png"></div>
       </div>
       <div class="p-5">
-        <h3 class="text-2xl font-bold tracking-tight text-colour">Susan</h3><span class="text-xl text-colour">Anna
-          Chaplain</span>
-        <p class="mt-3 mb-4 font-light text-colour">Susan offers spiritual support and companionship to the people of
-          portsmouth.</p>
+        <h3 class="text-2xl font-bold tracking-tight text-colour">Mark</h3><span class="text-xl text-colour">Church Warden</span>
+        <p class="mt-3 mb-4 font-light text-colour">Mark is our church warden and has attended Saint Mary's for over 50 years.</p>
         <div class="flex flex-col sm:flex-row gap-2 w-full"><a href="mailto:mission@church.com" class="
           bg-white text-black hover:bg-zinc-100
           flex-1 text-center px-2 py-2 text-sm font-medium bg-action hover:bg-action
@@ -54,7 +52,7 @@ require_once 'src/Views/Starter/Header.php';
         <h3 class="text-2xl font-bold tracking-tight text-colour">Susan</h3><span class="text-xl text-colour">Anna
           Chaplain</span>
         <p class="mt-3 mb-4 font-light text-colour">Susan offers spiritual support and companionship to the people of
-          portsmouth.</p>
+          York.</p>
         <div class="flex flex-col sm:flex-row gap-2 w-full"><a href="mailto:mission@church.com" class="
           bg-white text-black hover:bg-zinc-100
           flex-1 text-center px-2 py-2 text-sm font-medium bg-action hover:bg-action
@@ -69,10 +67,8 @@ require_once 'src/Views/Starter/Header.php';
             src="../../../public/assets/PortsMethodist/Susan.png"></div>
       </div>
       <div class="p-5">
-        <h3 class="text-2xl font-bold tracking-tight text-colour">Susan</h3><span class="text-xl text-colour">Anna
-          Chaplain</span>
-        <p class="mt-3 mb-4 font-light text-colour">Susan offers spiritual support and companionship to the people of
-          portsmouth.</p>
+        <h3 class="text-2xl font-bold tracking-tight text-colour">Lucy</h3><span class="text-xl text-colour">Student Ministry</span>
+        <p class="mt-3 mb-4 font-light text-colour">Lucy supports students in their walk of faith and outreaches to international students through IFES</p>
         <div class="flex flex-col sm:flex-row gap-2 w-full"><a href="mailto:mission@church.com" class="
           bg-white text-black hover:bg-zinc-100
           flex-1 text-center px-2 py-2 text-sm font-medium bg-action hover:bg-action
