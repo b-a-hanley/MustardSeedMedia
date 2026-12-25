@@ -19,7 +19,7 @@
 
     <div class="text-center px-6 py-20 pb-9">
       <span class="mt-2 text-4xl font-bold tracking-tight text-colour sm:text-5xl">Dear</span>
-      <span class="mt-2 text-4xl font-bold tracking-tight text-colour sm:text-5xl"><?= htmlspecialchars($name) ?></span>
+      <span class="mt-2 text-4xl font-bold tracking-tight text-primary sm:text-5xl"><?= htmlspecialchars($name) ?></span>
     </div>
     <!-- Train Trips -->
     <div class="bg-[#6b705c] rounded-xl shadow-lg mx-4 my-6">
