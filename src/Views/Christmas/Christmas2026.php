@@ -67,7 +67,7 @@
     <div class="bg-[#6b705c] rounded-xl shadow-lg mx-4 my-6">
       <div class="grid grid-cols-1 gap-8 items-center py-6 px-6 md:grid-cols-2">
         <div class="flex justify-center">
-          <img class="h-auto max-w-full rounded-lg shadow-lg" alt="Church life" src="/assets/sermon.jpeg">
+          <img class="h-auto max-w-full rounded-lg shadow-lg" alt="Church life" src="/assets/Sermon.jpeg">
         </div>
         <div class="mx-auto max-w-2xl text-center text-2xl md:text-left">
           <div class="py-3">
