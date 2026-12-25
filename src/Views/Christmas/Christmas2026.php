@@ -58,7 +58,7 @@
           </div>
         </div>
         <div class="flex justify-center">
-          <img class="h-auto max-w-full rounded-lg shadow-lg" alt="Software Softie" src="/assets/Dashboard.png">
+          <img class="h-auto max-w-full rounded-lg shadow-lg" alt="Software Softie" src="/assets/Dashboard.jpeg">
         </div>
       </div>
     </div>
