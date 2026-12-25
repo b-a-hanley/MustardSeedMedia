@@ -7,4 +7,8 @@ class ChristmasController {
         ucfirst($name);
         require_once('src/Views/Christmas/Christmas.php');
     }
+    public function christmas2026($name = "") {
+        ucfirst($name);
+        require_once('src/Views/Christmas/Christmas2026.php');
+    }
 }

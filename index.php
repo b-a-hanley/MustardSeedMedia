@@ -126,6 +126,11 @@ switch ($uri) {
 		$name = isset($matches[1]) ? ucwords(strtolower(urldecode($matches[1]))) : null;
 		$controller->index($name);
 		break;
+	case (preg_match('#^/christmas2026(?:/([^/]+))?$#', $uri, $matches) ? true : false):
+		$controller = new Controllers\Christmas\ChristmasController();
+		$name = isset($matches[1]) ? ucwords(strtolower(urldecode($matches[1]))) : null;
+		$controller->christmas2026($name);
+		break;
 	default:
 		$controller = new Controllers\ErrorController();
 		$controller->index();
