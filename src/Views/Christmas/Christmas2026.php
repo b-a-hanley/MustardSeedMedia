@@ -17,7 +17,7 @@
 
   <div class="bg-section-background min-h-96 shadow-xl justify-center mx-3 my-3 rounded-xl py-9 relative z-10">
 
-    <div class="text-center px-6 pb-9">
+    <div class="text-center px-6 py-20 pb-9">
       <span class="mt-2 text-4xl font-bold tracking-tight text-colour sm:text-5xl">Dear</span>
       <span class="mt-2 text-4xl font-bold tracking-tight text-colour sm:text-5xl"><?= htmlspecialchars($name) ?></span>
     </div>
